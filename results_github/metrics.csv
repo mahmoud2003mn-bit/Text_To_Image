@@ -1,0 +1,5 @@
+Model,CLIP Score (higher better),FID (lower better)
+Base SD v1.5,31.8707332611084,163.1817169189453
+"LoRA v1 (rank 4, 1000 imgs, 500 steps)",32.370643615722656,171.28265380859375
+"LoRA v2 (rank 16, 6.5k imgs, 1500 steps)",32.28865432739258,154.16409301757812
+"LoRA v3 (U-Net + Text Encoder, rank 16, full data)",31.865222930908203,141.35171508789062
